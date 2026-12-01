@@ -3,6 +3,9 @@
 	box-sizing: border-box;
 }
 
+body{
+	/*background-color: black;*/
+}
 @font-face{
 	font-family: 'title';
 	src: url('FluxischElse-Light.woff') format('woff');
@@ -15,40 +18,56 @@
 
 .container{
 	display:flex;
-	/*padding: 5rem;*/
+	justify-content: center;
+	width:100vw;
 
 }
 
+.title{
+	width:100vw;
+	height: 100vh;
+}
 
 .block{
 	display:flex;
 	flex-direction: column;
 	width:50%;
-	height:500vh;
-	background-color:#CEFF8F;
+	height:100%;
+	background-color:#cafc03;
 	
 }
 
-.title{
-	transform: rotateY(-45deg);
-	transform-origin: 0 0;
+h1{
+	padding-top:50px;
+	/*padding-left: 40rem;*/
+	position:fixed;
+	writing-mode: sideways-lr; 
+ 	text-orientation: mixed;
 	font-family: 'title';
-	font-size:3vw;
+	font-size:4vw;
 	letter-spacing: -2px;
 	color:black;
-
+	text-align: right;
 }
+
 ul{
 	list-style-type: none;
 	margin: 0;
 	padding: 0;
 }
 
+p:hover{
+	color: #fc03f4;
+	transform:scale(1.2);
+}
+
 a{
-	padding-top:1rem;
+
+	padding-top:.5rem;
 	padding-bottom:1rem;
-	width: 200%;
-	border-top: 2px solid black;
+	padding-left:1rem;
+	width: 100%;
+	/*border-top: 2px solid black;*/
 	border-bottom: 2px solid black;
 	font-size:5vw;
 	font-family: "text";

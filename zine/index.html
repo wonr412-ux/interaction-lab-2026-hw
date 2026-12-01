@@ -13,7 +13,7 @@
 	<div class="bg-layer" id="img-1" style="background-image:url('Scan 5.jpg')"></div>
 	<div class="bg-layer" id="img-2" style="background-image:url('Scan 6.jpg')"></div>
 	<div class="bg-layer" id="img-3" style="background-image:url('Scan 7.jpg')"></div>
-	<div class="bg-layer" id="img-4" style="background-image:url('Scan.jpg')"></div>
+
 </div>
 	<div class="header-container" data-bg="#3A3A3A" data-h1-color="#F291C3" data-img="img-header">
 		<div class="header-girls"><h1>Girls</h1></div>
@@ -43,8 +43,8 @@
 				<p class="byline">By Staci Bu Shea</p>
 			</article>
 			<article class="entry entry-right">
-				<h2 class="t-wide">At The Threshold</h2>
-				<p class="byline">By Robin Brettar</p>
+				<a href="article1.html"><h2 class="t-wide">At The Threshold</h2>
+				<p class="byline">By Robin Brettar</p></a>
 			</article>
 			<article class="entry">
 				<h2 class="t-display">How to... bar before?</h2>
@@ -90,7 +90,9 @@
 			</article>
 		</div>
 	</section>
-	<div class="tankyou" data-bg="#3A3A3A" data-h1-color="#F291C3" data-img="img-4"></div>		
+	<div class="tankyou" data-bg="#3A3A3A" data-h1-color="#F291C3" data-img="none">
+	<img src="Scan.jpg" alt="">
+</div>		
 
 </div>
 
@@ -110,7 +112,7 @@
 				layer.classList.toggle('active', layer.id === d.img);
 			});
 
-			document.body.classList.toggle('show-final', d.img === 'img-4');
+			document.body.classList.toggle('show-final', entry.target.classList.contains('tankyou'));
 		});
 	}, { rootMargin: '-50% 0px -50% 0px' });
 

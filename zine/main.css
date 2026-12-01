@@ -163,7 +163,7 @@ p{
 	font-size: 2vw;
 	line-height: 1.15;
 	text-transform: none;   
-	color: white;
+	color: #E3E2CA;
 	-webkit-text-stroke: 2px #F291C3; 
   	paint-order: stroke fill;
 	/*mix-blend-mode: difference;*/
@@ -174,8 +174,8 @@ p{
 }
 
 .screen{
-	--title: white;
-	--byline: white;
+/*	--title: white;
+	--byline: white;*/
 	width: 100vw;
 	height: 100vh;
 	/*margin-bottom: 100px;*/
@@ -184,8 +184,12 @@ p{
 	grid-template-rows: repeat(6, minmax(0, 1fr));
 }
 
-.screen-2{ --title: white; --byline: white; }
-.screen-3{ --title: white; --byline: white; }
+/*.screen-2{ 
+	--title: white; 
+	--byline: white; }
+.screen-3{ 
+	--title: white; 
+	--byline: white; }*/
 
 .listing{
 	grid-column: 2 / 9;
@@ -199,6 +203,26 @@ p{
 	max-width: 75%;
 }
 
+article{
+	color:#E3E2CA;
+	-webkit-text-stroke: 2px #F291C3; 
+	transition:  .2s ease;
+	filter:blur(2px);
+
+
+}
+article:hover{
+	transform:scale(1.2);
+	color:greenyellow;
+	filter:blur(0);
+	transition: all .2s ease;
+}
+
+/*.entry .byline:hover{
+	color:greenyellow;
+	transition:  .5s ease;
+}*/
+
 .entry-right{
 	align-self: flex-end;
 	text-align: right;
@@ -208,14 +232,15 @@ p{
 	font-weight: 400;
 	font-size: 5vw;
 	line-height: 1.1;
-	color: var(--title);
-	-webkit-text-stroke: 1px #F291C3; 
+	/*color: white;*/
   	paint-order: stroke fill;
 	/*mix-blend-mode: difference;*/
 }
 
 .entry h2 small{
 	font-size: .6em;
+	/*color:white;*/
+	/*-webkit-text-stroke: 1px #F291C3; */
 	/*mix-blend-mode: difference;*/
 }
 
@@ -224,7 +249,8 @@ p{
 	font-size: 1.5vw;
 	line-height: 1.25;
 	text-transform: none;
-	color: var(--byline);
+	/*color: white;*/
+	/*-webkit-text-stroke: 1px #F291C3; */
 	margin-top: .5vw;
 	/*mix-blend-mode: difference;*/
 }
@@ -247,12 +273,17 @@ p{
 	src: url('BBB-JURAge.ttf') format('truetype');
 }
 .t-sans{ 
-	font-family: 'heading-font', Helvetica, sans-serif; }
+	font-family: 'heading-font', Helvetica, sans-serif; 
+}
 
 .t-serif{ 
-	font-family: 'title-serif', 'Times New Roman', serif; }
-.t-wide{ font-family:
-	 'title-wide', Helvetica, sans-serif; font-size: 1.8vw; }
+	font-family: 'title-serif', 'Times New Roman', serif; 
+}
+
+.t-wide{ 
+	font-family: 'title-wide', Helvetica, sans-serif; 
+	 font-size: 1.8vw; 
+	}
 .t-display{ 
 	font-family: 'title-display', Helvetica, sans-serif; text-transform: uppercase; }
 
@@ -262,10 +293,28 @@ p{
 
 
 .tankyou{
-	width:100vw;
-	height:100vh;
+	width: 100vw;
 }
 
+.tankyou img{
+	display: block;
+	width: 100%;
+	height: auto;
+	-webkit-mask-image: linear-gradient(to bottom, transparent 0, #000 40vh);
+	mask-image: linear-gradient(to bottom, transparent 0, #000 40vh);
+}
+
+a{
+	text-decoration: none;
+	color:#E3E2CA;
+}
+
+a:hover{
+	transform:scale(1.2);
+	color:greenyellow;
+	filter:blur(0);
+	transition: all .2s ease;
+}
 h1,
 .screen .listing,
 .title,
