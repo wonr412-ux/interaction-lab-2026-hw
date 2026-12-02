@@ -9,11 +9,11 @@
 	<body>
 	<div class="container">
 		<div class="title">
-
-		<h1>rachaels interaction lab 26</h1>
-			</div>
+			<div class="r">rachael won </div>
+			<div class="p">parsons interaction design lab</div>
+			<div class="f">fall <span class="num">2026</span></div>
+		</div>
 		<div class="block">
-	
 				<a href="walk/walk.html"><p>walk</p></a>
 				<a href="interview/home.html"><p>interview</p></a>
 				<a href="recipe/recipe.html"><p>recipe</p></a>
@@ -21,9 +21,52 @@
 				<a href="painting/index.html"><p>painting</p></a>
 				<a href="recreation/index.html"><p>grid</p></a>
 				<a href="zine/index.html"><p>girls like us</p></a>
-			
 		</div>
 		</div>
+
+		<script>
+const block = document.querySelector('.block');
+const originals = Array.from(block.children);
+let setHeight = 0;
+
+function setup() {
+	// remove old copies (needed when resizing)
+	block.querySelectorAll('.clone').forEach(el => el.remove());
+
+	function addCopy() {
+		originals.forEach(link => {
+			const clone = link.cloneNode(true);
+			clone.classList.add('clone');
+			clone.tabIndex = -1;
+			clone.setAttribute('aria-hidden', 'true');
+			block.appendChild(clone);
+		});
+	}
+
+	// height of one full set of links
+	addCopy();
+	setHeight = block.children[originals.length].offsetTop - originals[0].offsetTop;
+
+	// add enough copies to fill the screen with room to spare
+	const total = Math.ceil(block.clientHeight / setHeight) + 2;
+	for (let i = 2; i < total; i++) addCopy();
+
+	// start one set down so you can scroll up too
+	block.scrollTop = setHeight;
+}
+
+block.addEventListener('scroll', () => {
+	if (block.scrollTop < setHeight) {
+		block.scrollTop += setHeight;
+	} else if (block.scrollTop >= setHeight * 2) {
+		block.scrollTop -= setHeight;
+	}
+});
+
+// wait for your fonts so the heights are measured correctly
+document.fonts.ready.then(setup);
+window.addEventListener('resize', setup);
+</script>
 
 	</body>
 </html>
