@@ -2,7 +2,17 @@ body{
 	font-family
 	margin:0;
 	position:relative;
-	background-color: lavender;
+	background-color: white;
+}
+.title1{
+	margin: 50px;
+	right:0;
+	bottom:0;
+	position: fixed;
+	transform:scale(1);
+}
+.title1:hover {
+	transform: scale(1.5);
 }
 @font-face{
 	font-family:heading-font;
@@ -168,7 +178,7 @@ h1{
   	z-index:1;
 
 }
-img{
+.img{
 	z-index:2;
 	border-radius:100px;
 }

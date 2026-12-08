@@ -7,6 +7,14 @@ body{
 	overflow:clip;
 	/*cursor:none;*/
 }
+.title1{
+	margin: 50px;
+	position: fixed;
+	transform:scale(1);
+}
+.title1:hover {
+	transform: scale(1.5);
+}
 a{
 	/*cursor:none;*/
 }

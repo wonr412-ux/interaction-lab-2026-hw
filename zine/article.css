@@ -23,9 +23,10 @@ body{
 	overflow-x: hidden;
 }
 
+/* ---------- Girls Like Us link (top right) ---------- */
 
 .header-container{
-	height: 30vh;   /* spacer so the article starts below the big headings */
+	height: 30vh;
 }
 
 .home-link{
@@ -36,7 +37,7 @@ body{
 	display: block;
 	text-align: right;
 	text-decoration: none;
-	transform-origin: top right;    
+	transform-origin: top right;
 	transition: all .2s ease;
 	color: #F291C3;
 }
@@ -48,48 +49,57 @@ body{
 }
 
 .home-link h1{
-	position: static;                
+	position: static;
 	font-size: 3vw;
 	line-height: 1;
 	white-space: nowrap;
 	font-family: 'heading-font', Helvetica, sans-serif;
-	/*color: #F291C3;*/
 	paint-order: stroke fill;
 }
 
+/* ---------- Title: centered staircase ---------- */
 
 .title{
-	width: 100vw;
+	width: fit-content;              
+	margin: 0 auto;                  
+	/* padding: 3rem 0 5rem;               */
 	display: flex;
 	flex-direction: column;
-	justify-content: space-between;
+	align-items: flex-start;      
 	font-family: 'title-wide';
 	text-transform: uppercase;
 	font-size: 75px;
 	line-height: .8;
 	transform: rotate(-10deg);
-	padding-left: 50px;
-	padding-right: 50px;
+	transform-origin: center;
 	color: greenyellow;
-	-webkit-text-stroke: 2px #F291C3;
+	-webkit-text-stroke: 4px #F291C3;
+	paint-order: stroke fill;       
 }
 
-.the{
-	padding-left:7rem;
+/* the steps: each line starts further in */
+.at{        
+	margin-left: 0; 
 }
 
-.threshold{
-	padding-left:20rem;
+.the{       
+	margin-left: 1em; 
+}
+.threshold{ 
+	margin-left: 3em; 
 }
 
 .by{
-	padding-top: 1rem;
-	padding-left:50rem;
-	font-size:40px;
+	align-self: flex-end;
+	margin-top: .6em;
+	padding: 0;
+	font-size: .4em;                 
 	color: #F291C3;
 	text-transform: none;
-	-webkit-text-stroke: 0px #F291C3;
+	-webkit-text-stroke: 0;
 }
+
+
 .opening{
 	font-family: 'title-serif';
 	text-align: justify;
@@ -118,15 +128,18 @@ body{
 	padding-right: 20rem;
 	font-size: 30px;
 }
+
 .list{
 	padding-left: 5rem;
 	padding-right: 5rem;
 }
-li::marker {
-  content: "❥"; 
-  color: #037E6C;
-  font-size: 20px;
+
+li::marker{
+	content: "❥";
+	color: #037E6C;
+	font-size: 20px;
 }
+
 
 .seperate{
 	display: flex;
@@ -150,83 +163,54 @@ li::marker {
 	transform-origin: center bottom;
 }
 
-.cross{      
-	transform: rotate(-12deg) translateY(.2em); 
+.cross{
+	transform: rotate(-12deg) translateY(.2em);
 	animation: twist 8s infinite;
 }
 
-.the1{       
-	transform: rotate(9deg)  translateY(-.9em); 
+.the1{
+	transform: rotate(9deg) translateY(-.9em);
 	animation: twist1 6s infinite;
 	transform-origin: center;
 }
 
-
+.double{
+	display: inline;
+	flex-direction: row;
+	transform: rotate(9deg) translateY(0em);
+	animation: twist1 6s infinite;
+	transform-origin: center;
+}
 .threshold1{
-	 transform: rotate(14deg)  translateY(.6em); 
-	 animation: twist2 10s infinite;
-	}
+	transform: rotate(14deg) translateY(.6em);
+	animation: twist2 10s infinite;
+}
 
 @keyframes twist{
-	0% {
-		transform: rotate(-12deg) translateY(.2em);
-	}
-	50% {
-		transform: rotate(12deg) translateY(-.2em);
-	}
-	100% {
-		transform: rotate(-12deg) translateY(.2em);
-	}
+	0%   { transform: rotate(-12deg) translateY(.2em); }
+	50%  { transform: rotate(12deg) translateY(-.2em); }
+	100% { transform: rotate(-12deg) translateY(.2em); }
 }
 
 @keyframes twist1{
-	0% {
-		transform: rotate(9deg) translateY(-.9em);
-	}
-	50% {
-		transform: rotate(-9deg) translateY(-.9em);
-	}
-	100% {
-		transform: rotate(9deg) translateY(-.9em);
-	}
+	0%   { transform: rotate(9deg) ; }
+	50%  { transform: rotate(-9deg) ; }
+	100% { transform: rotate(9deg) ; }
 }
 
 @keyframes twist2{
-	0% {
-		transform: rotate(14deg) translateY(.6em);
-	}
-	50% {
-		transform: rotate(-14deg) translateY(.6em);
-	}
-	100% {
-		transform: rotate(14deg) translateY(.6em);
-	}
+	0%   { transform: rotate(14deg) translateY(.6em); }
+	50%  { transform: rotate(-14deg) translateY(.6em); }
+	100% { transform: rotate(14deg) translateY(.6em); }
 }
 
-@media(max-width:768px) {
+/* ---------- Mobile (keep this at the bottom) ---------- */
 
-	.title{
-		transform:scale(.5);
-	}
+@media (max-width: 768px){
 	.opening{
-		font-size:20px;
+		font-size: 20px;
 	}
 	.text{
-		font-size:20px;
+		font-size: 20px;
 	}
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-

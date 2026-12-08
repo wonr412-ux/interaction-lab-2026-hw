@@ -6,6 +6,14 @@ html, body{
 	overflow: hidden;
 	
 }
+.title{
+	margin: 30px;
+	position: fixed;
+	
+}
+.title:hover {
+	transform: scale(1.3);
+}
 p{
 	/*position:fixed;*/
 	color:white;
